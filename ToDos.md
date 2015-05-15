@@ -7,7 +7,6 @@
 ## Existing Graphs (bar & pie)
 
 ### General
-* Add tooltips
 * Better labeling
 * more parameters
 
@@ -24,5 +23,6 @@
 * ...
 
 # DONE
+* ~~Add tooltips~~ -> added in 0.0.7, very basic.
 * ~~Make viewbox optional (i.e. be able to create fix-size-graphs)~~ -> We prefer to use e.g. bootstrap grids to control site layout. We believe that the layout of the page should not be driven by the graphs.
 * ~~Provide a pub/sub mechanism~~ -> implemented (v0.0.6, using Reflux)
