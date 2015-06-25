@@ -7,6 +7,8 @@
 ## Existing Graphs (bar & pie)
 
 ### General
+* automatic paddingBottom calculation
+* improve playground -> clear documentation on params (defaults, interactivity, ...)
 * Better labeling
 * more parameters
 
@@ -17,7 +19,6 @@
 * Stacking
 
 ## New Graphs (in a new to-be-created-module)
-* Line
 * Area
 * Scatter
 * ...
